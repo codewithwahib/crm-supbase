@@ -174,8 +174,8 @@ function SavedRecords({ records, loading, search }: { records: SavedRecord[]; lo
                   `${data.values.sheetRate} / ${paint}`,
                   fmt(data.tray.total),
                   fmt(data.cover.total),
-                  <span className="font-semibold">{fmt(data.tray.total + data.cover.total)}</span>,
-                  <div className="flex justify-center gap-1.5">
+                  <span key="total" className="font-semibold">{fmt(data.tray.total + data.cover.total)}</span>,
+                  <div key="actions" className="flex justify-center gap-1.5">
                     <button type="button" onClick={() => setViewing(record)} className={iconClass} title="View" aria-label="View">
                       <FiEye className="w-3.5 h-3.5" aria-hidden="true" />
                     </button>
